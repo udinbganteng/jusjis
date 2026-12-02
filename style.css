@@ -70,5 +70,6 @@ html, body { max-width:100%; overflow-x:hidden; }
 .bottom-nav button.active { background:rgba(255,255,255,.16); opacity:1; }
 .bottom-nav:has(button:nth-child(2):last-child) { justify-content:center; gap:34px; }
 .bottom-nav:has(button:nth-child(2):last-child) button { min-width:86px; }
-.bottom-nav.is-hidden { display:none; }
-.app.catalog-user #shop .content { padding-bottom:28px; }
+.app.catalog-user .bottom-nav { display:none !important; }
+.bottom-nav.is-hidden { display:none !important; }
+.app.catalog-user #shop .content { padding-bottom:calc(24px + env(safe-area-inset-bottom)); }
